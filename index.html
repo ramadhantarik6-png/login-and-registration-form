@@ -1,0 +1,56 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome - Home</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #71b7e6, #9b59b6);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+        .container {
+            background: white;
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            text-align: center;
+            width: 350px;
+        }
+        h1 { color: #333; margin-bottom: 2rem; }
+        .btn-group { display: flex; flex-direction: column; gap: 15px; }
+        .btn {
+            padding: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+        .login-btn {
+            background-color: #9b59b6;
+            color: white;
+            border: 2px solid #9b59b6;
+        }
+        .login-btn:hover { background-color: #8e44ad; border-color: #8e44ad; }
+        .reg-btn {
+            background-color: transparent;
+            color: #9b59b6;
+            border: 2px solid #9b59b6;
+        }
+        .reg-btn:hover { background-color: #f8f0fc; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome</h1>
+        <p>Please choose an option to continue</p>
+        <div class="btn-group">
+            <a href="login.html" class="btn login-btn">Login</a>
+            <a href="register.html" class="btn reg-btn">Register New Account</a>
+        </div>
+    </div>
+</body>
+</html>
